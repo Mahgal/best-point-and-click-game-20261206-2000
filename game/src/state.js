@@ -14,7 +14,7 @@ export function createNight() {
     flags: { drawerOpen: false, cabinetOpen: false, lensSeated: false, lampLit: false },
     memory: { metCat: false, catWarned: false, readLog: false, triedLampBare: false },
     speaker: 'Keeper',
-    line: 'Night falls. The lamp is dark, the fleet is out there, and my lantern will not burn forever.',
+    line: 'Night falls and the storm is coming. The lamp is dark, the fleet is out there, and my lantern will not burn forever.',
   };
 }
 
