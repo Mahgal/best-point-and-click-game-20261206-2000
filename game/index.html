@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keeper of the Last Light</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1>Keeper of the Last Light</h1>
+    <div id="hud">
+      <span id="scenename"></span>
+      <span class="hudlabel">Lantern fuel</span>
+      <div id="fuelbar"><div id="fuel"></div></div>
+      <span id="fuelnum"></span>
+      <button id="restart" type="button">Restart night</button>
+    </div>
+  </header>
+  <div id="stage"></div>
+  <div id="dialogue"><span id="speaker"></span><span id="line"></span></div>
+  <div id="inventory"><span class="invlabel">Satchel</span><div id="slots"></div></div>
+  <p id="hint">Click a glowing object to use it. Edge arrows move between scenes. Keys 1-4 use hotspots, A/D move. Every action burns lantern fuel: light the lamp before it dies.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
